@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "utilitymenu",
+  "version": "${version}",
+  "name": "Utility Menu",
+  "description": "Mod-Menü für den Einzelspieler: Fullbright, Fly, Sprint-Boost, Zeit, Wetter, Heilen.",
+  "authors": ["Du"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.utilitymenu.UtilityMenuClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
